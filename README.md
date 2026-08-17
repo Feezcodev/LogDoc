@@ -1,20 +1,33 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# LogDoc 🪵🔍
 
-# Run and deploy your AI Studio app
+> **Automated DevOps Log Parsing, Error Identification & Diagnostic Tool**
 
-This contains everything you need to run your app locally.
+LogDoc is an AI-powered diagnostic application designed to analyze complex infrastructure logs, trace deployment errors, inspect pipelines, and accelerate root-cause analysis for DevOps engineers.
 
-View your app in AI Studio: https://ai.studio/apps/6dbc00b4-f7d9-48a2-b1a2-8eda00747c7e
+---
 
-## Run Locally
+## 🎯 Aim & Mission
 
-**Prerequisites:**  Node.js
+During modern CI/CD pipelines and microservice deployments, reading through thousands of lines of raw system logs leads to extended Mean Time to Resolution (MTTR). **LogDoc** bridges this gap by automatically parsing log streams, surfacing relevant stack traces, and presenting actionable diagnostic summaries with actionable remediation steps.
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 💡 How LogDoc Helps
+
+* **Fast-Track Troubleshooting:** Instantly isolate critical failures out of noise.
+* **Pipeline Visibility:** Inspect CI/CD steps and pinpoint failing stages.
+* **AI Diagnostics:** Leverages Google Gemini to deliver context-aware fixes and root-cause breakdowns.
+* **DevOps Workflow Ready:** Integrates cleanly into local terminal and container environments.
+
+---
+
+## 🛠 Step-by-Step Environment Setup & Deployment
+
+Here is the step-by-step workflow used to configure and deploy this repository on Linux/WSL:
+
+1. **Export & Extraction:** Exported the application boilerplate from Google AI Studio and extracted it locally into WSL (`Ubuntu`).
+2. **Version Control Initialization:**
+   ```bash
+   git init
+   git add .
+   git commit -m "Initial commit for LogDoc DevOps diagnostic web app"
