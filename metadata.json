@@ -1,0 +1,8 @@
+{
+  "name": "LogDoc",
+  "description": "A memory-efficient DevOps log analysis CLI tool and interactive diagnostic workbench powered by Gemini AI with Head/Heart/Tail extraction, secret redaction, and Rich diagnostic cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
